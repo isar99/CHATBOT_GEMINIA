@@ -21,3 +21,5 @@ It will send messages to users via email if they want to receive their daily tas
 - Gemini API
 - LangChain
 
+## Flow Diagram
+![Project flow diagram](project_flowchart.png)

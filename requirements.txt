@@ -17,3 +17,8 @@ streamlit
 numpy
 scikit-learn
 pydantic
+
+# Backend Integrations
+flask
+flask-smorest
+marshmallow
